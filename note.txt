@@ -1,0 +1,70 @@
+
+Week 1: Hashing, Index Mapping & Prefix Basics
+
+• Day 1: Contains Duplicate (Easy) — Introduces Hash Sets for O(1) lookup.
+• Day 2: Valid Anagram (Easy) — Introduces character frequency counting.
+• Day 3: Two Sum (Easy) — Introduces complement lookup with Hash Maps (Prerequisite for Two Sum II & 3Sum).
+• Day 4: Missing Number (Easy) — Introduces index-to-value mapping (Prerequisite for First Missing Positive).
+• Day 5: Range Sum Query - Immutable (Easy) — Introduces prefix[j] - prefix[i] range math (Prerequisite for Find Pivot Index & Subarray Sum Equals K).
+• Day 6: Find Pivot Index (Easy) — Applies prefix sums dynamically in a single pass.
+• Day 7: Review Day — Re-solve any Week 1 problem you struggled with from scratch.
+
+Week 2: Two Pointers & Substring Fundamentals
+
+• Day 8: Valid Palindrome (Easy) — Introduces converging two pointers from both ends.
+• Day 9: Remove Duplicates from Sorted Array (Easy) — Introduces read/write slow-fast pointers.
+• Day 10: Move Zeroes (Easy) — Reinforces in-place element swapping with two pointers.
+• Day 11: Merge Sorted Array (Easy) — Introduces reverse-direction two pointers.
+• Day 12: Find the Index of the First Occurrence in a String (Easy) — Introduces substring boundary matching (Prerequisite for sliding string windows).
+• Day 13: Is Subsequence (Easy) — Introduces dual-string pointer traversal.
+• Day 14: Review Day — Re-solve Week 2 problems and verify O(1) extra space on in-place problems.
+
+Week 3: Running State & Intermediate Hashing
+
+• Day 15: Best Time to Buy and Sell Stock (Easy) — Introduces tracking a running minimum state in one pass.
+• Day 16: Maximum Subarray (Medium) — Introduces Kadane's Algorithm for carrying running subarray sums (Prerequisite for Product of Array Except Self).
+• Day 17: Group Anagrams (Medium) — Builds on Day 2 by using frequency signatures as Hash Map keys.
+• Day 18: Top K Frequent Elements (Medium) — Combines Day 2 frequency maps with Bucket Sort or Heaps.
+• Day 19: Longest Consecutive Sequence (Medium) — Builds on Day 1 by using Hash Sets to detect sequence starts.
+• Day 20: Encode and Decode Strings (Medium) — Introduces length-prefixed string serialization.
+• Day 21: Review Day — Contrast O(n) Hash Map/Set patterns against O(n log n) sorting approaches.
+
+Week 4: Intermediate Two Pointers & String Parsing
+
+• Day 22: Two Sum II - Input Array Is Sorted (Medium) — Builds on Day 3 & Day 8 using converging pointers on sorted arrays.
+• Day 23: 3Sum (Medium) — Builds directly on Day 22 by fixing one number and running Two Sum II.
+• Day 24: Container With Most Water (Medium) — Introduces greedy boundary shrinking (Prerequisite for Trapping Rain Water).
+• Day 25: Sort Colors (Medium) — Builds on Day 9/10 with three-way partitioning (Dutch National Flag).
+• Day 26: Reverse Words in a String (Medium) — Combines string trimming with in-place two-pointer reversal.
+• Day 27: String to Integer (atoi) (Medium) — Practices strict state-machine edge-case handling.
+• Day 28: Review Day — Re-solve 3Sum and Container With Most Water without hints.
+
+Week 5: Prefix/Suffix Math & Variable Sliding Windows
+
+• Day 29: Product of Array Except Self (Medium) — Builds on Day 5 & Day 16 using prefix and suffix running products.
+• Day 30: Subarray Sum Equals K (Medium) — Combines Day 3 (Hash Map) + Day 5 (Prefix Sum) to count target subarrays.
+• Day 31: Longest Substring Without Repeating Characters (Medium) — Builds on Day 1 & Day 12 to introduce a variable-size sliding window.
+• Day 32: Longest Repeating Character Replacement (Medium) — Builds on Day 31 by adding max-frequency window math.
+• Day 33: Permutation in String (Medium) — Combines Day 2 (frequency array) + Day 31 (sliding window) into a fixed-size window.
+• Day 34: Find All Anagrams in a String (Medium) — Direct extension of Day 33 collecting all valid window start indices.
+• Day 35: Review Day — Compare the templates for fixed-size vs. variable-size sliding windows.
+
+Week 6: Intervals & 2D Matrices
+
+• Day 36: Merge Intervals (Medium) — Introduces sorting intervals and merging overlapping boundaries.
+• Day 37: Insert Interval (Medium) — Builds on Day 36 with linear interval partitioning.
+• Day 38: Rotate Image (Medium) — Introduces in-place 2D matrix transpose and row reversal.
+• Day 39: Spiral Matrix (Medium) — Practices four-boundary matrix traversal.
+• Day 40: Set Matrix Zeroes (Medium) — Uses first row/column as O(1) space markers.
+• Day 41: Valid Sudoku (Medium) — Applies Day 1 Hash Sets across rows, columns, and 3x3 sub-boxes.
+• Day 42: Review Day — Practice matrix index transformations without off-by-one errors.
+
+Week 7: Advanced Permutations & Hard Interview Classics
+
+• Day 43: Next Permutation (Medium) — Combines suffix scanning, pivot swapping, and two-pointer reversal.
+• Day 44: Trapping Rain Water (Hard) — Builds directly on Day 24 by tracking left and right max boundaries.
+• Day 45: Minimum Window Substring (Hard) — Builds on Day 31 & Day 33 with a two-map contracting sliding window.
+• Day 46: First Missing Positive (Hard) — Builds directly on Day 4 using in-place cyclic index sorting.
+• Day 47: Final Review — Hashing & Prefix Sums — Re-attempt Subarray Sum Equals K and Longest Consecutive Sequence.
+• Day 48: Final Review — Sliding Windows — Re-attempt Minimum Window Substring from scratch.
+• Day 49: Final Review — Two Pointers & Cyclic Sort — Re-attempt Trapping Rain Water and First Missing Positive.
