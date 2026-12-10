@@ -33,6 +33,19 @@ class ValidPalindrome:
             l += 1
             
         print(True)
+
+    def solution3(self):
+        s=self.s.lower()
+        sc=' ,@:.&*#$%"!?_-+=/|{[]}():;><^`\~'
+        for i in sc:
+            s=s.replace(i,'')
+        s=s.replace("'",'')
+        if s==s[::-1]:
+            print(True)
+            return True
+            
+        print(False)
+        return False
             
     
     def __utilfnAlphaNum(self, s):
@@ -47,5 +60,5 @@ class ValidPalindrome:
 s1 = "A man, a plan, a canal: Panama"
 s2 = "sdasdasd"
 
-vp = ValidPalindrome(s2)
-vp.solution2()
+vp = ValidPalindrome(s1)
+vp.solution3()
