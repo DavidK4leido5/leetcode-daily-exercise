@@ -18,10 +18,20 @@ class RemoveDuplicates():
                 self.nums[slow+1], self.nums[fast] = self.nums[fast], self.nums[slow+1]
                 slow += 1
             fast += 1
-            
+
         k = slow + 1
         print(k, self.nums)
         return k
+    
+    def solution2(self):
+        n = len(self.nums)
+        w = 1
+        for i in range(1,n):
+            if self.nums[i] != self.nums[i-1]:
+                self.nums[w] = self.nums[i]
+                w += 1
+        print(w)
+        return w
 
 
 # Given a integer array nums sorted in non-decreasing order, remove the duplicates in place
