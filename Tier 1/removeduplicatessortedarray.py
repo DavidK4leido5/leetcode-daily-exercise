@@ -17,9 +17,9 @@ class RemoveDuplicates():
             else:
                 self.nums[slow+1], self.nums[fast] = self.nums[fast], self.nums[slow+1]
                 slow += 1
-                k += 1
             fast += 1
-        
+            
+        k = slow + 1
         print(k, self.nums)
         return k
 
