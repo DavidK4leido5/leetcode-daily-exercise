@@ -5,13 +5,13 @@ class GroupAnagram:
     def sortGroup(self):
         groups = {}
 
-        for str in self.strs:
-            key = "".join(sorted(str))
+        for word in self.strs:
+            key = ''.join(sorted(word))
 
             if key not in groups:
                 groups[key] = []
             
-            groups[key].append(str)
+            groups[key].append(word)
 
         print(list(groups.values()))
 
@@ -19,7 +19,7 @@ class GroupAnagram:
         groups = {}
 
         for str in self.strs:
-            count = [0] * 26
+            count = [0] * 26 # [0,0,0,0,0,0.....]
             for letter in str:
                 count[ord(letter) - ord('a')] += 1
 
@@ -28,19 +28,17 @@ class GroupAnagram:
             if key not in groups:
                 groups[key] = []
 
-            groups[key].append(word)
+            groups[key].append(str)
         
-        return list(groups.values())
+        answer = list(groups.values())
+        print(answer)
+        return answer
 
-    
-strs1 = ["eat", "tea", "tan", "ate", "nat", "bat"]
-strs2 = [""]
-strs3 = ["a"]
 
-ga1 = GroupAnagram(strs1)
-ga2 = GroupAnagram(strs2)
-ga3 = GroupAnagram(strs3)
+# Given an array of strings strs, group the anagrams together. You can return the answer in any order.
+# Output: [["bat"],["nat","tan"],["ate","eat","tea"]]
 
-ga1.letterCounter()
-ga2.letterCounter()
-ga3.letterCounter()
+strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
+
+ga1 = GroupAnagram(strs)
+ga1.sortGroup()
